@@ -25,15 +25,20 @@ This SCI acquisition module is a sensor adapter designed by DFRobot. It supports
 
 ## Supported Analog SKU
 * SEN0114
-* SEN0161 
+* SEN0161
+* SEN0175
 * SEN0193
 * SEN0231
 * SEN0232
 * SEN0244
+* DFR0023
+* DFR0051
 * DFR0300
 
 ## Supported Digital SKU
 * KIT0021
+* SEN0137
+* DFR0067
 
 ## Supported I2C SKU
 * TEL0157
@@ -41,6 +46,7 @@ This SCI acquisition module is a sensor adapter designed by DFRobot. It supports
 * DFR0216
 * SEN0206
 * SEN0228
+* SEN0251
 * SEN0291
 * SEN0304
 * SEN0321
@@ -49,6 +55,7 @@ This SCI acquisition module is a sensor adapter designed by DFRobot. It supports
 * SEN0364
 * SEN0456
 * SEN0460
+* SEN0465
 * SEN0497
 * SEN0514
 * SEN0517
@@ -56,6 +63,10 @@ This SCI acquisition module is a sensor adapter designed by DFRobot. It supports
 * SEN0529
 * SEN0536
 * SEN0540
+* SEN0575
+* SEN0636
+* SEN0654
+* SEN0661
 
 ## Supported UART SKU
 * NULL
@@ -699,6 +710,7 @@ FireBeetle M0      |      √       |              |             |
 - 2021/08/17 - Version 1.0.0 released.
 - 2023/02/03 - Version 1.0.1 released.
 - 2023/03/23 - Version 1.0.2 released.
+- 2025/08/18 - Version 1.0.5 released.
 
 ## Credits
 

@@ -28,15 +28,20 @@ SCI采集模块(SCI Acquisition Module)是DFRobot设计的一款传感器转接�
 ## 模拟接口支持模块的 SKU
 * SEN0114
 * SEN0161
+* SEN0175
 * SEN0193
 * SEN0231
 * SEN0232
 * SEN0244
+* DFR0023
+* DFR0051
 * DFR0300
 
 
 ## 数字接口支持模块的 SKU
 * KIT0021
+* SEN0137
+* DFR0067
 
 ## I2C接口支持模块的 SKU
 * TEL0157
@@ -44,6 +49,7 @@ SCI采集模块(SCI Acquisition Module)是DFRobot设计的一款传感器转接�
 * DFR0216
 * SEN0206
 * SEN0228
+* SEN0251
 * SEN0291
 * SEN0304
 * SEN0321
@@ -52,6 +58,7 @@ SCI采集模块(SCI Acquisition Module)是DFRobot设计的一款传感器转接�
 * SEN0364
 * SEN0456
 * SEN0460
+* SEN0465
 * SEN0497
 * SEN0514
 * SEN0517
@@ -59,6 +66,10 @@ SCI采集模块(SCI Acquisition Module)是DFRobot设计的一款传感器转接�
 * SEN0529
 * SEN0536
 * SEN0540
+* SEN0575
+* SEN0636
+* SEN0654
+* SEN0661
 
 ## UART接口支持模块的 SKU
 * NULL
@@ -699,6 +710,7 @@ FireBeetle M0      |      √       |              |             |
 - 2021/08/17 - 1.0.0 版本
 - 2023/02/03 - 1.0.1 版本
 - 2023/03/23 - 1.0.2 版本
+- 2025/08/18 - 1.0.5 版本
 
 ## 创作者
 
